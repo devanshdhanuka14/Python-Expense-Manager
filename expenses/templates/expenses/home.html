@@ -1,0 +1,5 @@
+{% extends 'expenses/base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<p>Welcome! Please <a href="{% url 'signup' %}">Sign Up</a> or <a href="{% url 'login' %}">Login</a> to manage your expenses.</p>
+{% endblock %}
